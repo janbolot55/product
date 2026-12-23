@@ -1,0 +1,289 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  font-family: Poppins, sans-serif;
+  border: none;
+}
+
+.container {
+  max-width: 1080px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+#header {
+  padding-block: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+/* .header img {
+  
+} */
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+}
+nav a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #22343d;
+}
+
+nav a:first-child {
+  font-size: 16px;
+  font-weight: 600;
+  color: #22343d;
+}
+
+nav button {
+  font-size: 16px;
+  font-weight: 600;
+  width: 106px;
+  height: 43px;
+  border-radius: 4px;
+  border: none;
+  color: #173a56;
+}
+
+nav button:last-child {
+  font-size: 16px;
+  font-weight: 400;
+  width: 110px;
+  height: 43px;
+  border-radius: 4px;
+  background-color: #02897a;
+  color: #fff;
+}
+
+#work {
+  padding-block: 40px;
+}
+
+.work {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.work-text h1 {
+  width: 400px;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 60px;
+  color: #22343d;
+}
+
+.work-text p {
+  width: 360px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #22343d;
+  margin-top: 10px;
+}
+
+.work-text button {
+  margin-top: 30px;
+  width: 175px;
+  height: 53px;
+  border-radius: 4px;
+  background-color: #02897a;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.work-text a {
+  font-weight: 700;
+  font-size: 16px;
+  color: #02897a;
+  border-bottom: 1px solid;
+}
+
+.work-text ion-icon {
+  width: 20px;
+  height: 17px;
+  border-radius: 1.13px;
+  color: #02897a;
+}
+
+#hero {
+  padding-block: 30px 0;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  color: #22343d;
+}
+
+.hero .block {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: flex-start;
+}
+.box h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #22343d;
+}
+
+.box p {
+  width: 240px;
+  line-height: 26px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.box img {
+  width: 20px;
+  height: 20px;
+  padding: 15px;
+  border-radius: 19px;
+  background-color: #02897a;
+}
+
+.btn {
+  text-align: center;
+  margin-top: 3%;
+}
+
+.btn button {
+  width: 130px;
+  height: 40px;
+  background-color: #02897a;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#mana {
+  padding-block: 30px 0;
+}
+
+.mana {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mana-box h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #22343d;
+}
+
+.mana-box span {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #22343d;
+}
+/* .mana-box {
+  font-size: 32px;
+  font-weight: 700;
+  color: #22343d;
+} */
+
+.mana-box p {
+  width: 386px;
+  height: 78px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+#support {
+  padding-block: 20px;
+}
+
+.support {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.support-text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.support-text h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #22343d;
+}
+
+.support-text p {
+  width: 386px;
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #22343d;
+}
+.support-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pro-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.pro-title h1 {
+  text-align: center;
+}
+
+.pro-title p {
+  width: 542px;
+  height: 52px;
+  font-size: 16px;
+  font-weight: 500;
+  left: 26px;
+}
+
+.pro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pro .boxes {
+  display: flex;
+  align-items: center;
+  
+}
